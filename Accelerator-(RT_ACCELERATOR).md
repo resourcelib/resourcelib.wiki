@@ -1,10 +1,8 @@
-# Accelerator (RT_ACCELERATOR)
-
 An accelerator is a keystroke defined by the application to give the user a quick way to perform a task. 
 
 When `ResourceInfo` encouters a resource of type 9 (`RT_ACCELERATOR`), it creates an object of type `AcceleratorResource` which contains a collection of instances of `Accelerator`. 
 
-# Reading Accelerator Resources
+## Reading Accelerator Resources
 
 The following example loads all accelerator resources from a file. 
 
