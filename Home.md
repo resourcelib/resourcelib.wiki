@@ -8,7 +8,7 @@ This project is a framework that enumerates resources and implements both read a
 Installation
 ------------
 
-resourcelib is distributed as a [NuGet package](https://www.nuget.org/packages/Vestris.ResourceLib).
+resourcelib is distributed as a [NuGet package](https://www.nuget.org/packages/Vestris.ResourceLib):
 
 ```
 PM> Install-Package Vestris.ResourceLib
@@ -45,16 +45,16 @@ using (ResourceInfo vi = new ResourceInfo())
 Reference
 ---------
 
-* [Bitmap (RT_BITMAP)](https://github.com/resourcelib/resourcelib/blob/master/Docs/Bitmap.md)
-* [Version (RT_VERSION)](https://github.com/resourcelib/resourcelib/blob/master/Docs/Version.md)
-* [Icon (RT_ICON, RT_GROUP_ICON)](https://github.com/resourcelib/resourcelib/blob/master/Docs/Icon.md)
-* [Menu (RT_MENU)](https://github.com/resourcelib/resourcelib/blob/master/Docs/Menu.md)
-* [Dialog (RT_DIALOG)](https://github.com/resourcelib/resourcelib/blob/master/Docs/Dialog.md)
-* [String (RT_STRING)](https://github.com/resourcelib/resourcelib/blob/master/Docs/String.md)
-* [Font (RT_FONT, RT_FONTDIR)](https://github.com/resourcelib/resourcelib/blob/master/Docs/Font.md)
-* [Accelerator (RT_ACCELERATOR)](https://github.com/resourcelib/resourcelib/blob/master/Docs/Accelerator.md)
-* [Cursor (RT_CURSOR, RT_GROUP_CURSOR)](https://github.com/resourcelib/resourcelib/blob/master/Docs/Cursor.md)
-* [Manifest (RT_MANIFEST)](https://github.com/resourcelib/resourcelib/blob/master/Docs/Manifest.md)
+* [[Bitmap (RT_BITMAP)|Bitmap-(RT_BITMAP)]]
+* [[Version (RT_VERSION)|Version-(RT_VERSION)]]
+* [[Icon (RT_ICON, RT_GROUP_ICON)|Icon-(RT_ICON,-RT_GROUP_ICON)]]
+* [[Menu (RT_MENU)|Menu-(RT_MENU)]]
+* [[Dialog (RT_DIALOG)|Dialog-(RT_DIALOG)]]
+* [[String (RT_STRING)|String-(RT_STRING)]]
+* [[Font (RT_FONT, RT_FONTDIR)|Font-(RT_FONT,-RT_FONTDIR)]]
+* [[Accelerator (RT_ACCELERATOR)|Accelerator-(RT_ACCELERATOR)]]
+* [[Cursor (RT_CURSOR, RT_GROUP_CURSOR)|Cursor-(RT_CURSOR,-RT_GROUP_CURSOR)]]
+* [[Manifest (RT_MANIFEST)|Manifest (RT_MANIFEST)]]
 
 Contributing
 ------------
