@@ -38,7 +38,7 @@ stringFileInfo["Weather"] = "Sunshine, beach volleyball.\0";
 versionResource.SaveTo(filename);
 ```
 
-Note that internally string resources are stored with an extra null terminator, a requirement of the Windows operating system. The library is consistent with this and always stores the value with two null terminators while doing the work of appending it to the assigned value when required.
+Note that internally string resources are stored with an extra null terminator, a requirement of the Windows operating system. The library is consistent with this and always stores the value with a unicode null terminator while doing the work of appending it to the assigned value when required.
 
 Generating a complete version resource header allows you to save version information into a file that doesn't have any. This is more involved because you must generate all the structures. ResourceLib makes it easy since you don't have to worry about structure sizes or data alignment.
 
