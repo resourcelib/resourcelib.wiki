@@ -68,3 +68,4 @@ varFileInfoTranslation[ResourceUtil.USENGLISHLANGID] = 1300;
 
 versionResource.SaveTo(filename);
 ```
+.NET assemblies use slightly different headers for strings in a StringFileInfo block. (The indicated length for a string also considers the padding). You can write in this format by setting the static flag `StringTableEntry.ConsiderPaddingForLength = true` before saving.
